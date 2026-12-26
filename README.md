@@ -1,49 +1,162 @@
-# MEDEX NEBIUS – Evidence-Aware Research Agent
+# MEDEX NEBIUS 2027
 
-**Release candidate / draft. Replace placeholders and verify all claims before publishing.**
+## Evidence-Aware AI Research Agent
 
-MEDEX NEBIUS is an evidence-aware research CLI designed to help technical researchers find and inspect supporting sources. It extends an existing MEDEX architecture while keeping the private production system outside the competition release.
+MEDEX NEBIUS is an evidence-aware research application
+designed to help users inspect the sources behind
+AI-generated technical research claims.
 
-## Architecture
+Built by Medin Livakovic.
 
-Public question → Omega Super Brain → Tavily search adapter → Research Engine → source normalization, filtering, deduplication and ranking → evidence report → Nebius Token Factory inference via the existing adapter → strict JSON and exact quotation matching → cited claims.
+## Core Features
 
-The local cost guards constrain request reservations; they are not hard dollar limits. Source text and model output are untrusted. Source filtering is heuristic; exact quote matching does not prove that a claim follows from a quote, that sources are independent, or that a statement is true. No automatic tool execution is intended in this research path.
+- Omega Super Brain
+- Intelligent Model Routing
+- Nebius Token Factory Integration
+- Tavily Search Integration
+- AI Council
+- Self-Correction Engine
+- Engineering Verification
+- Confidence Engine
+- Research Intelligence Engine
+- Evidence and Citation Engine
+- Persistent Cost Guard
+- Response Validation
+- Performance Monitoring
+- SHA-256 Audit Logging
+- Heuristic Prompt Injection Filtering
 
-## Setup
+## Research Architecture
 
-1. Install Python [verify supported version; development uses Python 3.12].
-2. Clone [PUBLIC REPOSITORY URL].
-3. Create and activate a virtual environment. Install the project's verified dependencies (for example `python -m pip install -r requirements.txt` if the reviewed release includes that file). Document any additional setup here.
-4. From the repository root:
+Public Research Question
+    -> Tavily Search
+    -> Research Intelligence
+    -> Source Filtering and Ranking
+    -> Evidence Report
+    -> Omega Super Brain
+    -> Nebius Token Factory
+    -> Response Validation
+    -> Citation and Quotation Checks
 
-```powershell
-python -B medex_final.py test
-python -B medex_final.py demo
-python -B medex_final.py live
-python -B medex_final.py status
-```
+## Technology
 
-The offline demo uses synthetic fixtures, not real provider calls. Live mode requires valid Nebius and Tavily API keys, available credits, and interactive confirmation. Keys may be entered at the hidden prompt or supplied through an appropriate local secret mechanism. Never commit them. For previously used cost databases, supply `--nebius-budget` and `--tavily-budget` with their existing paths. New databases are for first use only.
+- Python 3.12
+- Nebius Token Factory
+- Tavily Search API
+- SQLite
+- JSON
+- Python Standard Library
+- Git and GitHub
 
-## Testing instructions
+## Verified Development Results
 
-Use a public research question, for example:
+| Verification | Result |
+|---|---|
+| Offline regression tests | 259/259 |
+| Test failures | 0 |
+| Test errors | 0 |
+| Unexpected network attempts during tests | 0 |
+| Clean GitHub clone | PASS |
+| Isolated Python environment | PASS |
+| Offline demonstration | PASS |
+| Tavily live search | Successful calls recorded |
+| Complete Nebius live research pipeline | Pending |
 
-```powershell
-python -B medex_final.py live --question "What does NIST recommend for identifying and managing AI risks?"
-```
+## Installation
 
-Inspect the returned source URLs, quotes, and claims. `CITATIONS_CHECKED` means quotes match the source excerpts, not that facts have been verified. A failed or unsupported response should not be represented as success. The local receipt includes the source hash so test results can be associated with the tested version.
+Python 3.12 and Git are recommended.
 
-Actual live model and usage: [FILL FROM SUCCESSFUL RUN AND PROVIDER DASHBOARDS].
+    git clone https://github.com/Medomedex/MEDEX-NEBIUS-2027.git
+    cd MEDEX-NEBIUS-2027
+    python -m venv .venv
 
-Judge access / credentials and cost arrangements: [PROVIDE A SAFE, WORKING, NO-CHARGE TEST OPTION FOR JUDGES; NEVER PUBLISH PERSONAL API KEYS].
+On Windows:
 
-## Development during the submission window
+    .\.venv\Scripts\Activate.ps1
 
-Existing MEDEX architecture predates the hackathon. Document the actual new Nebius adapter, safety mechanisms, research integration, evidence matching and demonstration work completed on or after December 18, 2026. Provide dated commits and identify any reused components. Do not claim pre-existing work was newly created.
+On Linux or macOS:
+
+    source .venv/bin/activate
+
+No third-party Python packages were required for the
+verified offline test environment.
+
+## Offline Testing
+
+    python -B medex_final.py test
+
+## Offline Demonstration
+
+    python -B medex_final.py demo
+
+The offline demonstration uses synthetic fixtures.
+It does not call real AI providers.
+
+## Project Status
+
+    python -B medex_final.py status
+
+## Live Research
+
+    python -B medex_final.py live --help
+
+Live execution requires explicit authorization,
+valid Nebius and Tavily credentials, and available
+provider credits and local budget reservations.
+
+Provider charges may apply.
+
+A complete successful Nebius live research run remains
+pending. Offline tests must not be interpreted as proof
+of successful live provider execution.
+
+Existing budget databases must be preserved.
+
+Never publish or commit API credentials.
+
+## Security and Cost Controls
+
+The project includes local request reservation limits,
+response validation, explicit live authorization,
+audit logging and heuristic source filtering.
+
+These controls do not guarantee security or establish
+a hard monetary spending limit.
+
+The repository has passed local heuristic checks.
+A comprehensive vulnerability audit remains pending.
+
+## Evidence Verification Limitations
+
+Citation checks validate exact quotation matching
+against supplied source excerpts.
+
+They do not establish factual truth, semantic
+entailment, or independent source confirmation.
+
+External source text and model responses are untrusted.
+
+Automatic tool execution is not enabled in the
+research pipeline.
+
+## Hackathon Development
+
+This competition project extends the existing MEDEX
+architecture with a dedicated Nebius research
+integration and evidence-aware research workflow.
+
+The private MEDEX JARVIS production system is not
+included in this repository.
+
+## Judge Access
+
+Offline testing and demonstration require no API keys.
+
+A no-charge live testing arrangement for judges
+has not yet been established.
 
 ## License
 
-[Select an OSI-approved license for the competition release only, confirm rights to all included files and add the full license at repository root. Do not publish the private MEDEX production system.]
+MIT License.
+
+Copyright (c) 2026 Medin Livakovic.
